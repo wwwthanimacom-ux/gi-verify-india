@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+<title>GI Verify India</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://unpkg.com/html5-qrcode"></script>
+
+</head>
+
+<body>
+
+<h1>GI Verify India</h1>
+
+<!-- SEARCH -->
+
+<section id="search" class="active">
+
+<h2>Product Verification</h2>
+
+<input id="code" placeholder="Enter Product Code">
+
+<button onclick="searchProduct()">Verify</button>
+
+</section>
+
+<!-- QR SCANNER -->
+
+<section id="qr">
+
+<h2>QR Scanner</h2>
+
+<div id="reader"></div>
+
+<br>
+
+<button onclick="startScanner()">Start Scanner</button>
+
+</section>
+
+<!-- INDIA MAP -->
+
+<section id="map">
+
+<h2>GI Product Map</h2>
+
+<div class="map-container">
+
+<img src="india-map.png">
+
+<div class="pin" style="top:70%;left:40%" onclick="showProduct('Aranmula Kannadi','images/aranmula.jpg')"></div>
+
+<div class="pin" style="top:65%;left:38%" onclick="showProduct('Wayanad Honey','images/honey.jpg')"></div>
+
+<div class="pin" style="top:60%;left:35%" onclick="showProduct('Kannur Coir','images/coir.jpg')"></div>
+
+</div>
+
+</section>
+
+<!-- CERTIFICATES -->
+
+<section id="certificate">
+
+<h2>GI Certificates</h2>
+
+<div class="cert-grid">
+
+<img src="images/aranmula-kannadi-cert.jpg">
+
+<img src="images/wayanad-honey-cert.jpg">
+
+<img src="images/wayanad-honey-cert-2.jpg">
+
+<img src="images/kannur-coir-cert.jpg">
+
+</div>
+
+</section>
+
+<!-- VIDEO -->
+
+<section id="video">
+
+<h2>GI Product Video</h2>
+
+<video controls>
+
+<source src="videos/gi-video.mp4" type="video/mp4">
+
+</video>
+
+</section>
+
+<!-- PRODUCT POPUP -->
+
+<div id="popup" class="popup">
+
+<h2 id="productName"></h2>
+
+<p id="productStatus"></p>
+
+<img id="productImage">
+
+<br>
+
+<button onclick="closePopup()">Close</button>
+
+</div>
+
+<!-- FUTURISTIC NAVIGATION -->
+
+<div class="nav">
+
+<button onclick="openTab('search')">🔎</button>
+
+<button onclick="openTab('qr')">📷</button>
+
+<button class="center-btn" onclick="openTab('map')">🌍</button>
+
+<button onclick="openTab('certificate')">📜</button>
+
+<button onclick="openTab('video')">🎬</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
